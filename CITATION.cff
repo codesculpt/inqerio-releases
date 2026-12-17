@@ -1,3 +1,4 @@
+# How to cite Inqerio. GitHub and Zenodo read this file. "version" and "date-released" are set by npm run release.
 cff-version: 1.2.0
 message: "If you used Inqerio in your research, please cite it as below and name the version you used."
 title: "Inqerio"
