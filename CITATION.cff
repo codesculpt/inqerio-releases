@@ -5,8 +5,8 @@ title: "Inqerio"
 type: software
 authors:
   - name: "CodeSculpt"
-version: "1.0.48"
-date-released: "2026-12-16"
+version: "1.0.49"
+date-released: "2026-12-17"
 doi: "10.5281/zenodo.25312634"
 url: "https://inqerio.com"
 abstract: "A local-first workspace for research: writing with citations, evidence searches and systematic reviews, statistical and qualitative analysis tied to an analysis plan, and an ethics consultant, with AI that runs on the researcher's own computer."
